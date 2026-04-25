@@ -1,0 +1,32 @@
+{
+  "name": "gramo-react-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GRAMO React restaurant ordering app with Supabase, Resend, Vercel API and private admin control dashboard.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "dev:api": "node server.js",
+    "dev:full": "concurrently \"npm run dev\" \"npm run dev:api\"",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server.js",
+    "check:server": "node --check api/index.js && node --check server.js && node --check server/app.js && node --check server/auth.js && node --check server/data.js && node --check server/mailer.js && node --check server/supabase.js",
+    "check": "npm run check:server && npm run build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0",
+    "resend": "^4.1.2",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {}
+}
